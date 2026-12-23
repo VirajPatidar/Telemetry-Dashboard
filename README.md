@@ -6,10 +6,6 @@ _A sample api has been built and used to achieve the same :  `pages/api/..`_
 
 <br/>
 
-**Link to the website:** [https://telemetry-dashboard.vercel.app/](https://telemetry-dashboard.vercel.app/)
-
-<br/>
-
 **Tech Stack**
 * Next.js
 * MATERIAL-UI
